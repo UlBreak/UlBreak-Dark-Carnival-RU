@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="UlBreak — Dark Carnival RU">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#17151e"/><stop offset="1" stop-color="#352331"/></linearGradient>
+    <pattern id="pat" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M21 0 42 21 21 42 0 21Z" fill="none" stroke="#d5ab73" stroke-opacity=".08"/></pattern>
+  </defs>
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/><rect width="1200" height="320" rx="20" fill="url(#pat)"/>
+  <rect x="17" y="17" width="1166" height="286" rx="13" fill="none" stroke="#b08a59" stroke-opacity=".65"/>
+  <path d="M76 85h4v150h-4z" fill="#d5ab73"/>
+  <g font-family="DejaVu Sans, sans-serif"><text x="110" y="90" font-size="20" font-weight="bold" letter-spacing="7" fill="#d5ab73">ULBREAK / LOCALIZATION</text>
+  <text x="105" y="164" font-size="64" font-weight="bold" fill="#f5ebd9">DARK CARNIVAL RU</text>
+  <text x="110" y="210" font-size="26" fill="#cfc3c7">Балаган безумия • Русская локализация</text>
+  <rect x="110" y="238" width="236" height="33" rx="5" fill="#ad7a48"/><text x="124" y="260" font-size="16" font-weight="bold" fill="#17151e">v0.2.1 / TEST BUILD</text>
+  <g transform="translate(1020 160)"><circle r="85" fill="#211b28" stroke="#d5ab73" stroke-width="2"/><path d="M0 -63 19 -19 63 0 19 19 0 63 -19 19 -63 0 -19 -19Z" fill="#ad7a48"/><circle r="17" fill="#f5ebd9"/><circle r="74" fill="none" stroke="#d5ab73" stroke-opacity=".3" stroke-dasharray="3 7"/></g></g>
+</svg>

@@ -1,0 +1,7 @@
+*.vpk
+*.zip
+/dist/
+/local/
+__pycache__/
+*.pyc
+.env

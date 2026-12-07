@@ -1,0 +1,19 @@
+{
+  "version": "0.2.1 TEST",
+  "pve_translations": 1719,
+  "new_keys": 1,
+  "corrected_keys": 1,
+  "remaining_previous_candidates": 355,
+  "novel_keys_unchanged": 195,
+  "general_diagnostic_resource": false,
+  "vpk_sha256": "386f0b4834472053acd07126a54a16342ee1cbf8933916c150468d0dd206c1c7",
+  "vpk_bytes": 817198,
+  "resources": {
+    "resource/localization/dark_carnival_game_mode_russian.txt": "de530529f2342c5d3fa1ff9f42382a369b55d3a5d356056f916cfd16e24c921e",
+    "resource/localization/novels/darkcarnival_russian.txt": "37a4880535bc8b679a9331b5052e3e02f58d24b54ca0d22002d0fb4f0617ff6b"
+  },
+  "official_original_pve_preserved": true,
+  "new_tokens_and_percent_counts_match": true,
+  "client_tested": false,
+  "vac_confirmed": false
+}

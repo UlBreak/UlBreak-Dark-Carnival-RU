@@ -1,0 +1,25 @@
+{
+  "version": "0.2.1-test",
+  "vpk_sha256": "386f0b4834472053acd07126a54a16342ee1cbf8933916c150468d0dd206c1c7",
+  "resources": [
+    {
+      "path": "resource/localization/dark_carnival_game_mode_russian.txt",
+      "patch": "pve.patch.txt",
+      "insertion_offset": 106403,
+      "base_sha256": "f90fca4c26b5574e1e98795c9c1991a3e50abf98e7acbc27f9d8c6970a96065e",
+      "patch_sha256": "07d31111195b63dba6568bc3b1219bc29157007942365630a55193e8f924a8f1",
+      "result_sha256": "de530529f2342c5d3fa1ff9f42382a369b55d3a5d356056f916cfd16e24c921e"
+    },
+    {
+      "path": "resource/localization/novels/darkcarnival_russian.txt",
+      "patch": "story.patch.txt",
+      "insertion_offset": 311517,
+      "base_sha256": "1e779cba87e3f5477da8e0e2f51195eb461f109b77453c2066e7241310e6a603",
+      "patch_sha256": "9717ca830da98f317aec276699711235ce103b4e7f4c0e4cd0538654f15446ec",
+      "result_sha256": "37a4880535bc8b679a9331b5052e3e02f58d24b54ca0d22002d0fb4f0617ff6b"
+    }
+  ],
+  "pve_keys": 1719,
+  "story_keys": 195,
+  "remaining_pve_candidates": 355
+}
